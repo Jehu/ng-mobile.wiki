@@ -1,3 +1,4 @@
 Welcome to the ng-mobile wiki!
 
-[Changelog](changelog)
+* [Changelog](changelog)
+* [(perhaps) interesting alternatives](Interesting-alternatives)
