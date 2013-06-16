@@ -12,7 +12,7 @@ So, why ng-mobile?
 
 ## ng- mobile is...
 
-* just a small module with some few dependencies to another great AngularJS and JavScript modules
+* just a small module with some few dependencies to another great AngularJS and JavaScript modules
 * a collection of some great work from others
 * an easy way to start mobile applications based on HTML5 and AngularJS
 * an starting point for my mobile experiements an and future applications
